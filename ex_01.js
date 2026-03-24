@@ -4,7 +4,7 @@ let continuar= true;
 
 while (continuar){
 
-let numero= parseFloat(prompt("digite um numero"(ou digite 0 para finalizar):));
+let numero= parseFloat(prompt("digite um numero(ou digite 0 para finalizar):"));
 if (!isNaN(numero)) {
     soma +=numero;   
 }else{

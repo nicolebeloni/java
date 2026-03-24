@@ -1,8 +1,9 @@
-funcition ex02 (){
+function ex02 (){
 
 
-for (let 1= 10; i--) {
+for (let i = 10; i>=1; i--) {
     console.log(i);
 }
 console.log ("lançamento realizado!");
+
 }
